@@ -23,7 +23,7 @@ class Button extends StatelessWidget{
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(24),
         ),
-
+        // bakla si josh
         child: isPrimary
           ? Text(
               text,
