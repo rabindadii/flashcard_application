@@ -15,18 +15,21 @@ class Button extends StatelessWidget{
     return Material(
       elevation: 0,
       borderRadius: BorderRadius.circular(24),
-    child: MaterialButton(
-      onPressed: onPressed,
-      color: isPrimary
-        ? const Color.fromARGB(255, 67, 55, 93)
-        : Color.fromRGBO(245, 245, 245, 1),
-      
-      child: isPrimary
-        ? Text(
-            text,
-            style: TextStyle(color: Color.fromRGBO(245, 245, 245, 1)),
-          )
-        : Text(text),
+      child: MaterialButton(
+        onPressed: onPressed,
+        color: isPrimary
+          ? const Color.fromARGB(255, 67, 55, 93)
+          : Color.fromRGBO(245, 245, 245, 1),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(24),
+        ),
+
+        child: isPrimary
+          ? Text(
+              text,
+              style: TextStyle(color: Color.fromRGBO(245, 245, 245, 1)),
+            )
+          : Text(text),
       ),
     );
   }
